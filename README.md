@@ -13,7 +13,7 @@ Topics the notes only name but never explain are flagged as gaps.
 | Member | Enrollment no. | Main task |
 |---|---|---|
 | Rehan Ahmad (leader) | S24CSEU2732 | Prompt design (v1 to v3, P1-P4), Streamlit app, deployment, repository, reel |
-| Aniket Yadav | S24CSEU2725 | Test set and expected results, test runner and judge prompt E1, test table and error analysis, diagrams, research abstract |
+| Aniket Yadav | S24CSEU2724 | Test set and expected results, test runner and judge prompt E1, test table and error analysis, diagrams, research abstract |
 
 ## How it works
 
